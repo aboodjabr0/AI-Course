@@ -1,0 +1,167 @@
+MESSAGE 1
+- Tool used: Chatgpt
+
+- Original prompt: write me an email for my boss
+
+- Result: Sure. What do you want to tell your boss in the email?
+
+For example, is it about requesting leave, explaining an absence, asking for a raise, giving a work update, or something else? 
+
+- Improved prompt:this whole universe is fractional.
+
+for more context i am a project manager at Lumio, a 40-person company that makes lamps and light fittings. 
+
+Lumio is moving headquarters to the planet magrathea, and i decided to follow in 5 weeks. 
+
+The whole story starts today, the current year is 7419.
+
+
+im in charge of launching the AUBE range of lamps for the client
+Bazar Betelgeuse, a chain of 35 shops, planned in 6 weeks. Nothing
+is going to plan. 
+
+and i want to send the email for Marek (My Manager) to ask how Lumio's move to Magrathea will work (exact date and
+time, what everyone has to prepare, what is covered…)
+
+- Result: Hi Marek,
+
+I hope you're doing well.
+
+With Lumio's move to Magrathea coming up in the next five weeks, I wanted to check in on the arrangements so I can plan my own relocation and make sure everything is ready on my side.
+
+Could you please clarify a few details about the move?
+
+- **Date and time:** Do we have a confirmed departure date and time?
+- **Preparation:** What will everyone need to prepare or arrange before the move?
+- **Costs and coverage:** Which expenses will Lumio cover, such as transport, accommodation, or relocation costs?
+- **Logistics:** Will there be a coordinated transport plan for employees and their belongings?
+- **Next steps:** Is there anything I should complete or submit before departure?
+
+Given the upcoming launch of the AUBE range for Bazar Betelgeuse, I would also appreciate any information on how the move might affect our work schedule and project priorities.
+
+Thanks in advance for your help. I look forward to hearing from you.
+
+Best regards,  
+[Your Name]  
+Project Manager | Lumio
+
+- What made the difference: what made the difference is that i provided the ai with enough context to provide tailored answer for my own situation instead for something generic 
+
+
+
+MESSAGE 2
+- Tool used: chatgpt
+- Original prompt:dinner idea
+- Result: Creamy garlic chicken pasta
+Ingredients (2 servings):
+- 250 g pasta
+- 2 chicken breasts or 300 g chicken pieces
+- 3 garlic cloves, minced
+- 200 ml cooking cream
+- 2 tbsp grated Parmesan
+- 1 tbsp olive oil or butter
+- Salt, pepper, paprika
+- Optional: spinach or mushrooms
+Method:
+1. Boil pasta in salted water. Save a little pasta water.
+2. Season chicken with salt, pepper, and paprika. Cook in a pan with olive oil until golden and cooked through.
+3. Add garlic and cook for 30 seconds.
+4. Pour in cream and Parmesan. Simmer gently for 3–4 minutes.
+5. Add pasta and a splash of pasta water. Toss until creamy.
+Serve with a simple salad or toasted bread.
+
+- Improved prompt:i live with my partner and my 2 children, aged 9 and 6 so we are total 4 people at the table. 
+
+so for dinner i wan a meal that is quick to make between tow moving boxes
+
+- Result:Chicken and cheese quesadillas
+20 minutes
+Serves 4
+One pan
+
+Ingredients
+- 8 medium tortillas
+- 400–500 g chicken breast, diced
+- 200 g grated cheese (cheddar or mozzarella)
+- 1 bell pepper, diced (optional)
+- 1 tsp paprika
+- ½ tsp garlic powder
+- Salt and pepper
+- A little oil
+- Optional: yogurt, sour cream or ketchup for dipping
+How to make them
+1. Heat a little oil in a pan. Cook the diced chicken with paprika, garlic powder, salt and pepper for 8–10 minutes, until fully cooked.
+2. Add the bell pepper if using, and cook for another 2 minutes.
+3. Put some chicken and cheese on one half of each tortilla. Fold it over.
+4. Toast each quesadilla in the pan for 2 minutes per side, until golden and the cheese melts.
+5. Cut into triangles and serve.
+Keep dinner simple
+Serve with whatever you have available:
+- Cucumber and tomato slices
+- A bowl of yogurt
+- Carrot sticks
+- A few leftover fries or chips
+
+- What made the difference: the refined prompt included how many peple this meal should serve and the required time to makae it so the ai privided a more detailed answer 
+
+MESSAGE 3
+- Tool used: chatgpt
+- Original prompt:explain pensions
+- Result:A pension is money you receive after you stop working, usually when you reach retirement age.
+
+Think of it as money for your future self. During your working years, money is set aside so that you can still pay for food, housing, bills and other expenses when you no longer earn a regular salary.
+
+The basic idea is:
+
+You work today → money is saved or invested → you receive income in retirement.
+
+There are different types of pensions, and the way they work depends on your country and your employer.
+The three main types of pension
+
+
+1. State pension
+
+The government pays you a pension when you reach the required retirement age and meet the contribution or eligibility rules. It is generally funded through the country's social security system.
+
+
+
+2. Workplace pension
+
+Your employer arranges a pension scheme. You may contribute part of your salary, and your employer may contribute money too. This can be a valuable benefit on top of your salary. 
+MoneyHelper+1
+
+3. Private pension
+
+You open and contribute to a pension yourself, rather than relying only on your employer's scheme. This can help you build additional retirement savings.
+
+
+Two ways a pension can work
+The most important distinction is between these two types:
+Type	How it works
+Defined contribution	You build a pot of money through contributions and investment returns. The final amount is not guaranteed.
+Defined benefit	The scheme promises a retirement income, usually based on your salary and years of service.
+
+
+- Improved prompt:i do understand this but im trying to explain it for my 9-year-old. 
+
+he is asking why his grandmother doesn't work anymore so i need a short simple explanation with a good example to suit his age
+
+- Result:You could explain it to him like this:
+
+"Remember how Grandma used to go to work when she was younger? When people work, they can save a little money for when they're older.
+
+When Grandma got older, she stopped working every day. But she still needs money to buy food, pay for things and enjoy her life.
+
+So, when she was working, she and the people who help with pensions put money aside for her future. Now she gets some of that money every month. It's called a pension.
+
+It's a bit like filling up a piggy bank while you're working, so you can use the money later when you don't work anymore."
+
+A simple example he might understand:
+
+"Imagine you save 1 dinar every week from your pocket money. After 10 weeks, you have 10 dinars. You can use that money later to buy something, even if you didn't get pocket money that week.
+
+A pension works a little like that, but for grown-ups and over many years."
+
+You can finish with: "Grandma doesn't work anymore because she's retired. She's worked for many years, and now she gets to enjoy more time resting and doing things she likes."
+
+- What made the difference: in the first prompt the ai gave the general explaination but when i gave the full context and who is the target to understand pension he gave shorter better result 

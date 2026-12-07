@@ -1,0 +1,52 @@
+FOOD SPOTTED IN THE FRIDGE
+- Skyr, yogurt, cream cheese, milk
+- Lettuce, carrots, cherry tomatoes
+- Red and green bell peppers
+- Strawberries, grapes, melon, apples, oranges
+- Pickles, ketchup, mustard, mayonnaise
+- Possible ham and cheese (check labels)
+
+DINNERS FOR THE NEXT 5 DAYS
+| Day   | Dish                              | People | Fridge items used                         | Preparation time |
+|-------|-----------------------------------|--------|-------------------------------------------|------------------|
+| Day 1 | Creamy tomato and carrot pasta    | 4      | Tomatoes, carrots, greens, cream cheese   | 20 min           |
+| Day 2 | Chicken and vegetable wraps        | 4      | Lettuce, peppers, carrots, tomatoes, yogurt | 25 min         |
+| Day 3 | Nut-free beef and vegetable rice   | 5      | Carrots, peppers, tomatoes, leafy greens  | 30 min           |
+| Day 4 | Ham and cheese tortilla pizzas     | 4      | Tomatoes, peppers, ham, cheese             | 20 min           |
+| Day 5 | Red lentil vegetable soup          | 4      | Carrots, peppers, tomatoes, leafy greens  | 30 min           |
+
+SHOPPING LIST
+Aisle: Meat and poultry
+| Item                  | Estimated price (JOD) |
+|----------------------|----------------------|
+| Chicken breast, 500 g | 3.69                 |
+| Minced beef, 500 g    | 4.76                 |
+
+Aisle: Dry goods
+| Item                 | Estimated price (JOD) |
+|---------------------|----------------------|
+| Pasta, 500 g         | 0.89                 |
+| Rice, 1 kg           | 1.40                 |
+| Red lentils, 1 kg    | 0.75                 |
+
+Aisle: Bakery
+| Item                 | Estimated price (JOD) |
+|---------------------|----------------------|
+| Tortilla wraps, 2 packs | 3.54              |
+| Bread loaf           | 0.83                 |
+
+Aisle: Dairy
+| Item                 | Estimated price (JOD) |
+|---------------------|----------------------|
+| Mozzarella, 200 g    | 1.74                 |
+
+Aisle: Produce
+| Item                 | Estimated price (JOD) |
+|---------------------|----------------------|
+| Onions, 1 kg         | 0.49                 |
+| Lemons, 1 kg         | 0.49                 |
+| Garlic, 1 bulb       | 0.30                 |
+
+Total: 18.88 JOD
+Budget: 60 EUR (approx. 46.05 JOD)
+Remaining: approx. 27.17 JOD
